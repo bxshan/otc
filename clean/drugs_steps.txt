@@ -1,6 +1,8 @@
    52,011  rows in Products.txt
    11,470  products under an NDA (ANDA and BLA left out)
-    5,172  distinct drug names
-    4,882  not equal to the active ingredient on any product
-    3,969  one or two words
-    3,969  distinct names after re-capitalising
+    5,172  distinct drug names as the FDA wrote them
+    4,934  distinct base names after removing a trailing strength or form ("ADDERALL 12.5" -> "ADDERALL")
+    4,636  not equal to the active ingredient of any product (any application type)
+    3,820  one or two words
+    3,770  only letters, spaces, apostrophes and hyphens (no digits or symbols)
+    3,770  distinct names after re-capitalising

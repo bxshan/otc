@@ -1,0 +1,6 @@
+   93,157  rows in the PLANTS checklist
+   48,994  accepted names (empty Synonym Symbol)
+    1,266    dropped: hybrid
+    5,062    dropped: not a species
+    9,297    dropped: below species level
+   33,366  distinct species binomials kept

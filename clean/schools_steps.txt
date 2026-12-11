@@ -1,0 +1,17 @@
+  102,178  rows in the NCES file (every public school record)
+  101,009  in the 50 states or DC
+   99,073  operating in 2024-25 (status 1, 3, 4, 5 or 8)
+   90,249  school type is Regular School
+   82,824  not a charter school
+   17,701  highest grade offered is 12
+   12,901  name says High School, Senior High, or ends in High or HS, in any letter case (not Junior High / Jr High / Middle)
+    8,890  name is unique in the whole NCES file
+      323    dropped: capitals-only name with a word whose capitals are not known
+      614    dropped: combined school (junior/senior, middle/high, K-12)
+       59    dropped: has a digit, bracket, slash or symbol
+      130    dropped: has a shortened word (Co, Twp, Mt, ...)
+       54    dropped: has a word in capitals (an acronym or a shortened word)
+      111    dropped: has an initial without a full stop
+        1    dropped: does not contain "High School"
+        0    dropped: written-out name is the same as another school's
+    7,598  name can be written out with confidence

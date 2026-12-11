@@ -1,0 +1,4 @@
+   32,333  rows in the Gazetteer places file
+   32,041  in the 50 states or DC
+   31,830  distinct "Town, State" strings
+      201    of which stand for more than one place

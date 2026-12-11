@@ -1,0 +1,6 @@
+   52,011  rows in Products.txt
+   11,470  products under an NDA (ANDA and BLA left out)
+    5,172  distinct drug names
+    4,882  not equal to the active ingredient on any product
+    3,969  one or two words
+    3,969  distinct names after re-capitalising
